@@ -6,7 +6,7 @@ from datetime import datetime
 
 # Настройки
 TOKEN = "8371645413:AAEt1pHl9sdD9_gFOyutMXwmf8kaurjNtBY"
-FOLDER = r"C:\Users\sylvi\Downloads"  # Папка для теста
+FOLDER = r"C:\Windows\Temp"  # Папка для теста
 
 # 1. Получаем имя ПК и время запуска
 pc_name = socket.gethostname()
